@@ -1,0 +1,45 @@
+we designed this framework to be easy to create your module all what you need is define three dictionarys and two functions :100: 
+
+# Define requirement stuff
+as we sayed above you need to define three dictionaries and two functions we need also to import obtainer class from core.module_obtainer package
+
+In the end the structure of module will be in this form
+```
+from core.module_obtainer import obtainer
+info = {
+        'author'            :'Creator name',
+        'date'              :'Create date',
+        'rank'              :'Rank of the module',
+        'category'          :'Main category of the module',
+        'path'              :'Module create path',
+        'license'           :'Module license',
+        'description'       :'Module description',
+        'references'        :['References for further reading']
+}
+options = {
+            'options_name'        :['require', 'description','value']
+}
+required = {
+        'start_required'     :'False/True', # using default starter
+        'check_required'     :'False/True' # module support on not support check option
+}
+def exploit(): # main exploit function
+    pass # stuff to do
+def check(): # check function if the module require it
+    pass # stuff to do
+```
+
+## explain info dictionary values
+
+The required keys in this dictionary are:
+
+| Key | Value Type | Value Content | Description |
+| --- | ---------- | ------------- | ----------- |
+| Author | String | Creator Name | define module creator name (eg: Ahmad Nourallah) | 
+| Date | String | Create Date | set module create date (eg: 2017-7-7) |
+| Rank | String | Module Rank | set the module rank (eg: Good) |
+| Category | String | Module Category | set module category (eg: exploit or auxiliary or anything you need) |
+| Path | String | Module Path | set module path (eg: auxiliary/core/modulename) |
+| License | String | Module License | set module license (eg: GPL-2.0) | 
+| Description | String | Module Description | set description for module |
+| References | String | Module References | add references for further read |

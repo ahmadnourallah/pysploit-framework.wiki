@@ -48,4 +48,8 @@ The required keys in this dictionary are:
 ## explain options dictionary values
 
 no require keys in this dictionary you can name your options freely but the value of options it's important
-the form of options value is:
+<br>the form of options value is:
+
+| Key | Value Type | Value Content | Description |
+| --- | ---------- | ------------- | ----------- |
+| Name Not Important | Array | ['Condition of option option','Description of option','Value of option'] | if the option is required (eg: Yes or No),descripe the option,set default value for option (Note: if you don't need to set  default value for option leave it null (eg: "") 

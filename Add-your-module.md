@@ -52,4 +52,27 @@ no require keys in this dictionary you can name your options freely but the valu
 
 | Key | Value Type | Value Content | Description |
 | --- | ---------- | ------------- | ----------- |
-| Name Not Important | Array | ['Condition of option option','Description of option','Value of option'] | if the option is required (eg: Yes or No),descripe the option,set default value for option (Note: if you don't need to set  default value for option leave it null (eg: "") 
+| Name Not Important | Array | ['Condition of option option','Description of option','Value of option'] | if the option is required (eg: Yes or No),descripe the option,set default value for option (Note: if you don't need to set  default value for option leave it null (eg: "")
+
+> Note: the arrangement of option value is necessary
+
+## explain options required values
+
+The required keys in this dictionary are:
+
+| Key | Value Type | Value Content | Description |
+| --- | ---------- | ------------- | ----------- |
+| start_required | String or Boolean | True or False | this option decide if the module need to use the default framework module starter or not| 
+| check_required | String or Boolean | True or False | this option decide if the module has the check feature |
+
+# Getting the options value from user
+when you start programming your module you will need to get the value of your option from user so you need something to handle with this situation for that the we create module_obtainer package to solve this problem 
+all what you need its import the package in your module by write this line
+```
+from core.module_obtainer import obtainer
+```
+then when you need to get value from specific option you can type 
+```
+obtainer.options['option_name'][2]
+```
+simply :+1: 

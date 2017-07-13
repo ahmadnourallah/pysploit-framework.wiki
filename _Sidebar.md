@@ -1,3 +1,3 @@
 # Contactn Me
-* Facebook: <fb.com/ahmadnurallah>
-* Email:ahmadnurallah@gmail.com
+* Facebook: www.facebook.com/ahmadnurallah
+* Email: ahmadnurallah@gmail.com

@@ -43,3 +43,4 @@ The required keys in this dictionary are:
 | License | String | Module License | set module license (eg: GPL-2.0) | 
 | Description | String | Module Description | set description for module |
 | References | String | Module References | add references for further read |
+> Note: all keys in this dictionary write in  small letters 

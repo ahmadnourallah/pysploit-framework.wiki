@@ -44,3 +44,8 @@ The required keys in this dictionary are:
 | Description | String | Module Description | set description for module |
 | References | String | Module References | add references for further read |
 > Note: all keys in this dictionary write in  small letters 
+
+## explain options dictionary values
+
+no require keys in this dictionary you can name your options freely but the value of options it's important
+the form of options value is:

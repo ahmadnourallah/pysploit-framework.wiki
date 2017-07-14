@@ -54,5 +54,4 @@ after installing all the requirement and download the framework you can run the 
 ```
 sudo python3 PySploit.py
 ```
-> Note: you should run the framework from his directory directly <br>
-enjoy :+1: 
+> Note: you should run the framework from his directory directly enjoy :+1: 

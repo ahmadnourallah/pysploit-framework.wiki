@@ -6,7 +6,11 @@ in this version the framework has three argument you can use it the commands are
 | -h, --help | None | show help message and exit | 
 | -v, --version | None | show program version and exit | 
 | -c, --create | FileName | create sample with specific file name |
-
+| -m, --manual | None | open framework man page (if the framework installed on your device) |
+| -u, --upgrade | None | check if the tool has new version |
+| -i, --install | None | install framework on your device | 
+| -un, --uninstall | None | uninstall framework from your device | 
+ 
 > to open framework interpreter just run it without any arguments
 
 # Framework Commands

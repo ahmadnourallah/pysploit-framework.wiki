@@ -30,7 +30,7 @@ and by following this concept we will be divided the commands to two parts
 | banner | None | show framework banner |
 | exec | Command(s) | execute command in shell |
 | restart | None | reimport module (updat change in module) |
-
+| upgrade | None | check if framework has new update |
 ## The module mode commands
 
 | Command | Value | Description |

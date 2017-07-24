@@ -31,6 +31,7 @@ and by following this concept we will be divided the commands to two parts
 | exec | Command(s) | execute command in shell |
 | restart | None | reimport module (updat change in module) |
 | upgrade | None | check if framework has new update |
+| search | Search Query | searching for modules |
 ## The module mode commands
 
 | Command | Value | Description |
@@ -43,3 +44,4 @@ and by following this concept we will be divided the commands to two parts
 | info | None | show module info  (author name, create date, description, ....)
 | banner | None | show framework banner |
 | exec | Command(s) | execute command in shell |
+| search | Search Query | searching for modules |

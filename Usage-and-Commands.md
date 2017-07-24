@@ -43,5 +43,6 @@ and by following this concept we will be divided the commands to two parts
 | help | None | show module options |
 | info | None | show module info  (author name, create date, description, ....)
 | banner | None | show framework banner |
+| upgrade | None | check if framework has new update |
 | exec | Command(s) | execute command in shell |
 | search | Search Query | searching for modules |
